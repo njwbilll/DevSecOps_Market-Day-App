@@ -6,7 +6,7 @@ COPY . .
 RUN npm run build
 
 FROM nginx:alpine
-RUN apk upgrade --no-cache \
+RUN apk update && apk upgrade --no-cache \
  && apk add --no-cache openssl libcap \
  && mkdir -p /etc/nginx/certs /var/cache/nginx /var/log/nginx /var/run \
  && openssl req -x509 -nodes -newkey rsa:2048 -days 365 \
