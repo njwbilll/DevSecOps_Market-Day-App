@@ -44,3 +44,4 @@ app.use(notFound);
 app.use(errorHandler);
 
 app.listen(3001, () => console.log(`Market Day API berjalan di port 3001`));
+
