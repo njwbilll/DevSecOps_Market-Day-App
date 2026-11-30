@@ -1,4 +1,4 @@
-FROM node:20-alpine
+FROM node:20.17.0-alpine
 RUN apk upgrade --no-cache && apk add --no-cache openssl && npm install -g npm@11.21.2
 WORKDIR /app
 
