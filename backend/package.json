@@ -16,6 +16,8 @@
     "express-rate-limit": "^7.5.0",
     "helmet": "^8.0.0",
     "jsonwebtoken": "^9.0.2",
+    "lodash": "4.17.15",
+    "minimist": "1.2.0",
     "prisma": "^6.19.0",
     "zod": "^4.6.7"
   },
